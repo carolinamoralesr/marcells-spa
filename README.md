@@ -38,7 +38,7 @@ Sigue estos pasos para clonar y ejecutar el proyecto localmente:
 1. Clona el repositorio:
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/carolinamoralesr/marcells-spa.git
 cd marcells-spa
 ```
 
